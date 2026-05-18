@@ -11,4 +11,4 @@ I am a passionate Computer Science Engineering student focused on building moder
 - [Personal Portfolio](https://krincy01.github.io/Portfolio/) - My live custom-built portfolio website.
 
 ### 📬 Connect with Me
-- **Email:** patelkrincy@2007gmail.com
+- **Email:** patelkrincy01@gmail.com
